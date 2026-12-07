@@ -1,65 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>MedLife — Медичний центр</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  </head>
+  <body>
     <header class="hero">
-        <h1>✚ MedLife</h1>
-        <h2>Сучасний медичний центр</h2>
-        <p>Ваше здоров'я — наш головний пріоритет!</p>
-        <div class="hero-image"><img src="https://images.pexels.com/photos/7580253/pexels-photo-7580253.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Медичний центр"></div>
+      <h1>✚ MedLife</h1>
+      <h2>Сучасний медичний центр</h2>
+      <p>Ваше здоров'я — наш головний пріоритет!</p>
+      <div class="hero-image">
+        <img
+          src="https://images.pexels.com/photos/7580253/pexels-photo-7580253.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+          alt="Медичний центр"
+        />
+      </div>
     </header>
     <nav aria-label="Основна навігація">
-        <a href="index.html" aria-current="page">Головна</a>
-        <a href="about.html">Про нас</a>
-        <a href="services.html">Послуги</a>
-        <a href="doctors.html">Лікарі</a>
-        <a href="contacts.html">Контакти</a>
+      <a href="index.html" aria-current="page">Головна</a>
+      <a href="about.html">Про нас</a>
+      <a href="services.html">Послуги</a>
+      <a href="doctors.html">Лікарі</a>
+      <a href="contacts.html">Контакти</a>
     </nav>
     <main>
-        <section>
-            <h2>Вітаємо в MedLife!</h2>
-            <p>MedLife — демонстраційний вебсайт медичного центру, створений для ознайомлення пацієнтів із медичними послугами, спеціалістами та графіком роботи.</p>
+      <section>
+        <h2>Вітаємо в MedLife!</h2>
+        <p>
+          MedLife — демонстраційний вебсайт медичного центру, створений для
+          ознайомлення пацієнтів із медичними послугами, спеціалістами та
+          графіком роботи.
+        </p>
+      </section>
+      <div class="cards">
+        <section class="card">
+          <img
+            src="https://images.pexels.com/photos/7088524/pexels-photo-7088524.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+            alt="🩺 Медичні послуги"
+          />
+          <div class="card-content">
+            <h3>🩺 Медичні послуги</h3>
+            <p>Консультації лікарів</p>
+            <p>Лабораторні дослідження</p>
+            <p>Ультразвукова діагностика</p>
+            <p>Профілактичні огляди</p>
+            <a class="button" href="services.html">Детальніше →</a>
+          </div>
         </section>
-        <div class="cards">
-        <section class="card"><img src="https://images.pexels.com/photos/7088524/pexels-photo-7088524.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="🩺 Медичні послуги">
-            <div class="card-content">
-                <h3>🩺 Медичні послуги</h3>
-                <p>Консультації лікарів</p><p>Лабораторні дослідження</p><p>Ультразвукова діагностика</p><p>Профілактичні огляди</p>
-                <a class="button" href="services.html">Детальніше →</a>
-            </div>
+        <section class="card">
+          <img
+            src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+            alt="👨‍⚕️ Наші спеціалісти"
+          />
+          <div class="card-content">
+            <h3>👨‍⚕️ Наші спеціалісти</h3>
+            <p>Сімейний лікар</p>
+            <p>Кардіолог</p>
+            <p>Невролог</p>
+            <p>Педіатр</p>
+            <a class="button" href="doctors.html">Детальніше →</a>
+          </div>
         </section>
-        <section class="card"><img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="👨‍⚕️ Наші спеціалісти">
-            <div class="card-content">
-                <h3>👨‍⚕️ Наші спеціалісти</h3>
-                <p>Сімейний лікар</p><p>Кардіолог</p><p>Невролог</p><p>Педіатр</p>
-                <a class="button" href="doctors.html">Детальніше →</a>
-            </div>
+        <section class="card">
+          <img
+            src="https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"
+            alt="🕒 Графік роботи"
+          />
+          <div class="card-content">
+            <h3>🕒 Графік роботи</h3>
+            <p>Понеділок — п'ятниця: 08:00–19:00</p>
+            <p>Субота: 09:00–15:00</p>
+            <p>Неділя: вихідний</p>
+            <a class="button" href="contacts.html">Детальніше →</a>
+          </div>
         </section>
-        <section class="card"><img src="https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="🕒 Графік роботи">
-            <div class="card-content">
-                <h3>🕒 Графік роботи</h3>
-                <p>Понеділок — п'ятниця: 08:00–19:00</p><p>Субота: 09:00–15:00</p><p>Неділя: вихідний</p>
-                <a class="button" href="contacts.html">Детальніше →</a>
-            </div>
-        </section>
-        </div>
-        <section class="contacts">
-            <h2>Контактна інформація</h2>
-            <p>Місто: Дніпро</p>
-            <p>Запис на прийом через реєстратуру (демонстраційний опис).</p>
-            <a class="button" href="contacts.html">Контакти →</a>
-        </section>
+      </div>
+      <section class="contacts">
+        <h2>Контактна інформація</h2>
+        <p>Місто: Дніпро</p>
+        <p>Запис на прийом через реєстратуру (демонстраційний опис).</p>
+        <a class="button" href="contacts.html">Контакти →</a>
+      </section>
     </main>
     <footer>
-        <p>MedLife © 2026</p>
-        <p>Розробник: Приходько Максим</p>
-        <p>Група: КМП-23-2/9 | Варіант №19</p>
-        <p class="small">Навчальний демонстраційний проєкт, не реальний медичний заклад.</p>
+      <p>MedLife © 2026</p>
+      <p>Розробник: Приходько Максим</p>
+      <p>Група: КМП-23-2/9 | Варіант №19</p>
+      <p class="small">
+        Навчальний демонстраційний проєкт, не реальний медичний заклад.
+      </p>
     </footer>
-</body>
+  </body>
 </html>
