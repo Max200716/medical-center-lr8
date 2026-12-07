@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedLife — Медичний центр</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f0f7f8;
+        color: #263c42;
+      }
+
+      header {
+        background: linear-gradient(135deg, #087e8b, #36b9a5);
+        color: white;
+        text-align: center;
+        padding: 60px 20px 30px;
+      }
+
+      header h1 {
+        font-size: 48px;
+        margin: 0;
+      }
+
+      header p {
+        margin-top: 10px;
+        font-size: 18px;
+      }
+
+      .hero-image {
+        max-width: 1000px;
+        margin: 25px auto 0;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .hero-image img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        display: block;
+      }
+
+      nav {
+        background: #ffffff;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 2px 8px #00000010;
+      }
+
+      nav a {
+        color: #087e8b;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 15px;
+      }
+
+      nav a:hover {
+        color: #36b9a5;
+      }
+
+      main {
+        max-width: 1100px;
+        margin: 40px auto;
+        padding: 20px;
+      }
+
+      h2 {
+        color: #087e8b;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 30px;
+      }
+
+      .card {
+        background: white;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px #0000000d;
+        transition: transform 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .card-content {
+        padding: 20px;
+      }
+
+      .card h3 {
+        color: #087e8b;
+        margin-top: 0;
+      }
+
+      .card p {
+        line-height: 1.7;
+        margin: 8px 0;
+      }
+
+      .contacts {
+        margin-top: 35px;
+        background: #d9f0ed;
+        padding: 25px;
+        border-radius: 12px;
+      }
+
+      footer {
+        background: #164e58;
+        color: white;
+        text-align: center;
+        padding: 25px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>✚ MedLife</h1>
+      <h2 style="color: white">Сучасний медичний центр</h2>
+      <p>Турбота про ваше здоров'я</p>
+
+      <div class="hero-image">
+        <img
+          src="https://images.pexels.com/photos/7580253/pexels-photo-7580253.jpeg?auto=compress&cs=tinysrgb&w=1200"
+          alt="Медичний центр"
+        />
+      </div>
+    </header>
+
+    <nav>
+      <a href="#about">Про нас</a>
+      <a href="#services">Послуги</a>
+      <a href="#doctors">Лікарі</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>Вітаємо в MedLife!</h2>
+        <p>
+          MedLife — демонстраційний вебсайт медичного центру, створений для
+          ознайомлення пацієнтів із медичними послугами, спеціалістами та
+          графіком роботи.
+        </p>
+      </section>
+
+      <div class="cards">
+        <section class="card" id="services">
+          <img
+            src="https://images.pexels.com/photos/7088524/pexels-photo-7088524.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Медичні послуги"
+          />
+          <div class="card-content">
+            <h3>🩺 Медичні послуги</h3>
+            <p>Консультації лікарів</p>
+            <p>Лабораторні дослідження</p>
+            <p>Ультразвукова діагностика</p>
+            <p>Профілактичні огляди</p>
+          </div>
+        </section>
+
+        <section class="card" id="doctors">
+          <img
+            src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Наші спеціалісти"
+          />
+          <div class="card-content">
+            <h3>👨‍⚕️ Наші спеціалісти</h3>
+            <p>Сімейний лікар</p>
+            <p>Кардіолог</p>
+            <p>Невролог</p>
+            <p>Педіатр</p>
+          </div>
+        </section>
+
+        <section class="card">
+          <img
+            src="https://images.pexels.com/photos/1170979/pexels-photo-1170979.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Графік роботи"
+          />
+          <div class="card-content">
+            <h3>🕒 Графік роботи</h3>
+            <p>Понеділок — п'ятниця: 08:00–19:00</p>
+            <p>Субота: 09:00–15:00</p>
+            <p>Неділя: вихідний</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="contacts" id="contacts">
+        <h2>Контактна інформація</h2>
+        <p>Місто: Дніпро</p>
+        <p>Запис на прийом через реєстратуру.</p>
+        <p>Навчальний демонстраційний проєкт.</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>MedLife © 2026</p>
+      <p>Розробник: Приходько Максим</p>
+      <p>Група: КМП-23-2/9 | Варіант №19</p>
+    </footer>
+  </body>
+</html>
